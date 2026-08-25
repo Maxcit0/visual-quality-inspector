@@ -1,0 +1,11 @@
+{
+  "dataset": "MVTec AD",
+  "category": "bottle",
+  "image_size": 224,
+  "batch_size": 32,
+  "epochs": 8,
+  "learning_rate": 0.0003,
+  "seed": 42,
+  "primary_metric": "macro_f1"
+}
+

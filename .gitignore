@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+mlruns/
+mlflow.db
+data/raw/
+data/processed/
+artifacts/
+*.pt
+*.pth
+*.keras
+
